@@ -42,10 +42,6 @@
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-restclient</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webclient</artifactId>
         </dependency>
         <dependency>
@@ -75,11 +71,6 @@
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-restclient-test</artifactId>
-            <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-webclient-test</artifactId>
             <scope>test</scope>
         </dependency>
@@ -89,22 +80,19 @@
             <scope>test</scope>
         </dependency>
 
-        <!-- Dependencies for Spring AI and LangChain4j integration. -->
-        <dependency>
-            <groupId>org.springframework.ai</groupId>
-            <artifactId>spring-ai-starter-model-openai</artifactId>
-            <version>2.0.0</version>
-        </dependency>
+        <!-- Dependencies for LangChain4j integration. -->
         <dependency>
             <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-open-ai</artifactId>
-            <version>1.25.0</version>
+            <artifactId>langchain4j-open-ai-spring-boot4-starter</artifactId>
+            <version>1.25.0-beta35</version>
         </dependency>
+
         <dependency>
             <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j</artifactId>
-            <version>1.25.0</version>
+            <artifactId>langchain4j-spring-boot4-starter</artifactId>
+            <version>1.25.0-beta35</version>
         </dependency>
+
     </dependencies>
 
     <build>

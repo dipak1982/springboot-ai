@@ -1,9 +1,11 @@
 package spring.com.springbootai.entity;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
 @Entity
 @Table(name = "students")
+@Data
 public class Student {
 
     @Id
@@ -32,39 +34,8 @@ public class Student {
         this.email = email;
     }
 
-    public Long getId() {
-        return id;
-    }
-
-    public String getStudentName() {
+    public String getName() {
         return studentName;
     }
 
-    public void setStudentName(String studentName) {
-        this.studentName = studentName;
-    }
-
-    public Integer getAge() {
-        return age;
-    }
-
-    public void setAge(Integer age) {
-        this.age = age;
-    }
-
-    public String getCourse() {
-        return course;
-    }
-
-    public void setCourse(String course) {
-        this.course = course;
-    }
-
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
-    }
 }
